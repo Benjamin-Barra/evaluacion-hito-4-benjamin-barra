@@ -1,6 +1,6 @@
 # Promps de IA con Claude
 
-# PROMP 1 ORIENTADO A Poblar Base de Datos
+# PROMP 1 ORIENTADO A Retroalimentación y aprendizaje sobre Django Framework
 
 
 Rol: Tutor de Django REST Framework

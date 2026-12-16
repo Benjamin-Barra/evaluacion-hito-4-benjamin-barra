@@ -23,7 +23,7 @@ class PlatoSerializer(serializers.ModelSerializer):
         return precio
     
     def validate_codigo(self, codigo):
-        if codigo.upper().endswitch('-TST'):
+        if codigo.upper().endswith('-TST'):
             raise serializers.ValidationError('Codigo reservado para pruebas internas')
         return codigo
         

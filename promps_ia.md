@@ -11,5 +11,3 @@ Formato: Explicación en archivo urls.py.
 Resultado: Indiqué la acción de cada método HTTP, por ejemplo as_view({"get": "list"}), Rechacé el router que propuso la IA y usé el id númerico, porque así se requiere en el Frontend.
 
 
-
-
